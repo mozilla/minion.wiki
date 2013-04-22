@@ -2,7 +2,7 @@
 
 This release is about front-end work and implementing the basic features so that we can invite Mozillians who work on web projects. Ideally we implement all this on top of the existing back-end and move the back-end changes forward to another iteration.
 
-Planned deployment: Friday, April 3rd.
+Planned deployment: Friday, May 3rd.
 
 ### Common User Stories
 
