@@ -13,9 +13,13 @@ Planned deployment: Friday, April 3rd.
 * I want to be able to invite Web Developers to use Minion
 * I want to be able to add sites to Minion and create specific test plans for those sites
 * I want to be able to give Web Developers access to test plans for specific sites
+* I want to see an overview of all sites and a summary of their last scan results
+* I want to see an overview of all recent scans done
 
 ### Web Developer Stories
 
-* I want to login to Minion and see all the current open issues for the sites that I work on or that I am responsible for
+* I want to see an overview of all my sites combined with a summary of the most recent scan results
+* I want to get a detail view of a scan so that i can see all the issues found for a specific site
+* I want to expand an issue to see in detail where that issue was found and what the exact problem is
 * I want to be able to start a scan when I have made changes to a deployed site
 * I want to easily share a specific result with my colleagues
