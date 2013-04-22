@@ -22,4 +22,4 @@ Planned deployment: Friday, April 3rd.
 * I want to get a detail view of a scan so that i can see all the issues found for a specific site
 * I want to expand an issue to see in detail where that issue was found and what the exact problem is
 * I want to be able to start a scan when I have made changes to a deployed site
-* I want to easily share a specific result with my colleagues
+
