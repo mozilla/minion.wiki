@@ -34,6 +34,10 @@ I would like to create or record a Zest script as part of the websec bug validat
 
 If we can assign a realistic bounty cost to each issue we find with Minion then we can quantify how much we are saving by using it and therefore hopefully justify more time spent improving it.
 
+### I want to see how often Minion is used
+
+We would like to see some basic statistics like the number of scans done, the return rate of developers, how often the site is used, etc. Ideally some metric that we can easily compare and graph periodically.
+
 ## Web Developer Stories
 
 ### I want to be able to request a test plan for a site that I am working on
