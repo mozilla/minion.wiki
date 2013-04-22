@@ -18,3 +18,4 @@ Planned deployment: Friday, April 3rd.
 
 * I want to login to Minion and see all the current open issues for the sites that I work on or that I am responsible for
 * I want to be able to start a scan when I have made changes to a deployed site
+* I want to easily share a specific result with my colleagues
