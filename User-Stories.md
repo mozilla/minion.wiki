@@ -1,10 +1,10 @@
-# Common User Stories
+## Common User Stories
 
 ### I want to login to Minion using Persona
 
 I want to login using Persona.
 
-# Security Assurance Team Stories
+## Security Assurance Team Stories
 
 ### I want to be able to invite Web Developers to use Minion
 
@@ -34,7 +34,7 @@ I would like to create or record a Zest script as part of the websec bug validat
 
 If we can assign a realistic bounty cost to each issue we find with Minion then we can quantify how much we are saving by using it and therefore hopefully justify more time spent improving it.
 
-# Web Developer Stories
+## Web Developer Stories
 
 ### I want to be able to request a test plan for a site that I am working on
 
@@ -64,7 +64,7 @@ When a found issue is a false positive, I want to be able to mark it as such so 
 
 Issues that are found should either have a very low false positive rate so developers don't need an external security specialist to vet the results before developers take action.
 
-# Minion Operational Stories
+## Minion Operational Stories
 
 ### I want to be able to easily spin up extra servers to scale Minion horizontally
 
@@ -80,7 +80,7 @@ Adding extra capacity to Minion should be as easy as spinning up an extra instan
 ### I want to be able to schedule scans to run on a regular basis and report diffs
 A regular scan would report if site X changed from test Y with result state A to test Y with result state B
 
-# Security Tool Maintainer Stories
+## Security Tool Maintainer Stories
 
 ### I want to find out which tools give the most false positives and negatives per vulnerability type
 
