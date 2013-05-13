@@ -6,7 +6,7 @@ Planned deployment: Friday, May 3rd.
 
 ### Common User Stories
 
-* I want to login to Minion using Persona
+* <s>I want to login to Minion using Persona</s>
 
 ### Security Assurance Team Stories
 
