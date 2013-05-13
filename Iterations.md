@@ -1,4 +1,4 @@
-## Iteration 1 / Minion 0.2
+## Minion 0.2
 
 This release is about front-end work and implementing the basic features so that we can invite Mozillians who work on web projects. Ideally we implement all this on top of the existing back-end and move the back-end changes forward to another iteration.
 
@@ -10,9 +10,6 @@ Planned deployment: Friday, May 3rd.
 
 ### Security Assurance Team Stories
 
-* I want to be able to invite Web Developers to use Minion
-* I want to be able to add sites to Minion and create specific test plans for those sites
-* I want to be able to give Web Developers access to test plans for specific sites
 * I want to see an overview of all sites and a summary of their last scan results
 * I want to see an overview of all recent scans done
 
@@ -25,4 +22,20 @@ Planned deployment: Friday, May 3rd.
 
 See full stories at [User Stories](https://github.com/mozilla/minion/wiki/User-Stories)
 
-## Iteration 1 / Minion 0.2
+## Minion 0.3
+
+This release is about moving the backend to a queue based design that will allow us to schedule multiple scans and run plugins in a distributed manner.
+
+## Minion 0.4
+
+This release is about building pages for administrators to manage users, sites and scans.
+
+### Security Assurance Team Stories
+
+* I want to be able to invite Web Developers to use Minion
+* I want to be able to add sites to Minion and create specific test plans for those sites
+* I want to be able to give Web Developers access to test plans for specific sites
+
+## Minion 0.5
+
+This release is about rolling out Minion for internal use.
