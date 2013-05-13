@@ -10,8 +10,8 @@ Planned deployment: Friday, May 3rd.
 
 ### Security Assurance Team Stories
 
-* I want to see an overview of all sites and a summary of their last scan results
-* I want to see an overview of all recent scans done
+* <s>I want to see an overview of all sites and a summary of their last scan results</s>
+* <s>I want to see an overview of all recent scans done</s>
 
 ### Web Developer Stories
 
