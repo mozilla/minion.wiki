@@ -39,3 +39,23 @@ This release is about building pages for administrators to manage users, sites a
 ## Minion 0.5
 
 This release is about rolling out Minion for internal use.
+
+## Minion 0.6
+
+This release is about metrics and providing reports that give us insight in the usage of Minion and the kind of web security bugs we are dealing with.
+
+## Minion 0.7
+
+This release is about plugins and plugin results.
+
+## Minion 0.8
+
+This release is about providing a user interface that is appropriate for a public facing site.
+
+## Minion 0.9
+
+-
+
+## Minion 1.0
+
+This release is about making Minion available to the wider public.
