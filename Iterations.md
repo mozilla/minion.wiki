@@ -60,7 +60,7 @@ This release is about providing a user interface that is appropriate for a publi
 
 ## Minion 0.9
 
--
+This release is about better integration with a cloud server provider so that we can dynamically scale Minion up when there is more demand than capacity.
 
 ## Minion 1.0
 
