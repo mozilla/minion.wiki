@@ -18,9 +18,11 @@ Planned deployment: Friday, May 3rd.
 
 ### Web Developer Stories
 
-* I want to see an overview of all my sites combined with a summary of the most recent scan results
-* I want to get a detail view of a scan so that i can see all the issues found for a specific site
-* I want to expand an issue to see in detail where that issue was found and what the exact problem is
-* I want to be able to start a scan when I have made changes to a deployed site
+* <s>I want to see an overview of all my sites combined with a summary of the most recent scan results</s>
+* <s>I want to get a detail view of a scan so that i can see all the issues found for a specific site</s>
+* <s>I want to expand an issue to see in detail where that issue was found and what the exact problem is</s>
+* <s>I want to be able to start a scan when I have made changes to a deployed site</s>
 
 See full stories at [User Stories](https://github.com/mozilla/minion/wiki/User-Stories)
+
+## Iteration 1 / Minion 0.2
