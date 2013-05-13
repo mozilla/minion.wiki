@@ -26,6 +26,12 @@ See full stories at [User Stories](https://github.com/mozilla/minion/wiki/User-S
 
 This release is about moving the backend to a queue based design that will allow us to schedule multiple scans and run plugins in a distributed manner.
 
+### Minion Operational Stories
+
+* I want to be able to easily spin up extra servers to scale Minion horizontally
+* I want to be able to easily scan a large number of websites
+* I want to be able to schedule scans to run on a regular basis
+
 ## Minion 0.4
 
 This release is about building pages for administrators to manage users, sites and scans.
