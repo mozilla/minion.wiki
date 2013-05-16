@@ -14,6 +14,10 @@ I would like to invite people to use Minion by entering their email address. Min
 
 I want to be able to maintain a list of sites and create specific test plans for those sites. A test plan includes a description of what tools will be run as part of the plan together with an optional configuration for those tools.
 
+### I want to optionally enable proof of site-ownership
+
+I want to flip a flag for a site so that the owner has to prove it owns the site. This means that the owner should implement some minion-provided secret value on the site and minion will check if that value matches before it attempts to run a scan.
+
 ### I want to be able to give Web Developers access to test plans for specific sites
 
 I want to easily give developers access to plans so that they can see the results and run the plan.
