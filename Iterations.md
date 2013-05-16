@@ -50,6 +50,10 @@ This release is about rolling out Minion for internal use.
 
 This release is about metrics and providing reports that give us insight in the usage of Minion and the kind of web security bugs we are dealing with.
 
+### Security Assurance Team Stories
+
+*  I want to see how often Minion is used
+
 ## Minion 0.7
 
 This release is about plugins and plugin results.
