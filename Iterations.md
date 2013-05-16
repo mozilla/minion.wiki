@@ -38,9 +38,14 @@ This release is about creating (command-line?) tools to administer Minion. More 
 ### Security Assurance Stories
 
 * I want to optionally enable proof of site-ownership
+
 * I want to be able to invite Web Developers to use Minion
 * I want to be able to add sites to Minion and create specific test plans for those sites
 * I want to be able to give Web Developers access to test plans for specific sites
+
+* I want to define groups of users
+* I want to easily group users together. For example a team or a company.
+* I want to give a group of Web Developers access to test plans for specific sites
 
 ## Minion 0.5
 
