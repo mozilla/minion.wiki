@@ -22,6 +22,14 @@ I want to flip a flag for a site so that the owner has to prove it owns the site
 
 I want to easily give developers access to plans so that they can see the results and run the plan.
 
+### I want to define groups of users
+
+I want to easily group users together. For example a team or a company.
+
+### I want to give a group of Web Developers access to test plans for specific sites
+
+I want to easily gives a group of developers access to plans so that they can see the results and run the plan.
+
 ### I want to see statistics about the kind of issues that Minion finds across all sites
 
 I would like to see statistics on for example the most common issues found. Or the longest outstanding issues.
