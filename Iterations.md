@@ -29,15 +29,15 @@ This release is about moving the backend to a queue based design that will allow
 ### Minion Operational Stories
 
 * I want to be able to easily spin up extra servers to scale Minion horizontally
-* I want to be able to easily scan a large number of websites
 * I want to be able to schedule scans to run on a regular basis
 
 ## Minion 0.4
 
-This release is about building pages for administrators to manage users, sites and scans.
+This release is about creating (command-line?) tools to administer Minion. More fancy tools will be created later, we will start with command line based tools to do basic administration. It also includes site ownership mechanism.
 
-### Security Assurance Team Stories
+### Security Assurance Stories
 
+* I want to optionally enable proof of site-ownership
 * I want to be able to invite Web Developers to use Minion
 * I want to be able to add sites to Minion and create specific test plans for those sites
 * I want to be able to give Web Developers access to test plans for specific sites
