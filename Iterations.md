@@ -28,8 +28,8 @@ This release is about moving the backend to a queue based design that will allow
 
 ### Minion Operational Stories
 
-* I want to be able to easily spin up extra servers to scale Minion horizontally
-* I want to be able to schedule scans to run on a regular basis
+* <s>I want to be able to easily spin up extra servers to scale Minion horizontally</s>
+
 
 ## Minion 0.4
 
