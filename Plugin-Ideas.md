@@ -41,3 +41,8 @@
 * Check if a site has a Django admin area publicly open
 * Check if a site runs in Django development mode (are there specific debug URLs enabled? Does the site dump a stack trace in case of an error?)
 
+### Server Plugins
+
+* NAMP Plugin
+* Blacklist-software plugin (find whether server is running a specific outdated java or nginx)
+* Server plugins (attack/find common misconfiguration?)
