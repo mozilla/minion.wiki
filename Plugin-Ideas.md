@@ -1,7 +1,7 @@
 ### New tools
 
 * Integrate with Arachni
-* Integrate with W3AF
+* Integrate with w3af
 
 ### Existing tools
 
